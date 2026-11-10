@@ -8,6 +8,7 @@ import categoryRouter from "./src/routes/category.routes.js";
 import productRouter from "./src/routes/product.routes.js";
 import cartRouter from "./src/routes/cart.routes.js";
 import mercadoRoutes from "./src/routes/mercado.routes.js";
+import searchRouter from "./src/routes/search.routes.js";
 
 const app = express();
 const port = 4500;
@@ -27,6 +28,7 @@ app.use("/api/tasks", taskRouter);
 app.use("/api/categories", categoryRouter);
 app.use("/api/products", productRouter);
 app.use("/api/cart", cartRouter);
+app.use("/api/search", searchRouter);
 
 //MercadoPago
 app.use("/api/mercado", mercadoRoutes);
